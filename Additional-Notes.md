@@ -1,4 +1,4 @@
-This part of the wiki will include material on topics that were omitted in the published version of Python in a Nutshell.
+This part of the wiki will include material on topics that came to light after the publication date of _Python in a Nutshell_.
 
 
 ## Chapter 2 - The Python Interpreter
