@@ -12,4 +12,4 @@ This part of the wiki will include material on topics that were omitted in the p
 
 ### The `with` statement (p.201)
 
-`[CPython 3.9+]` "Multiple context managers for a with statement can be enclosed in parentheses" is marked as `[3.10+]`. This feature was actually added in CPython 3.9 unintentionally, as a side-effect of introducing the new Python PEG parser. It was made an official language feature in 3.10.
+`[CPython 3.9+]` "Multiple context managers for a with statement can be enclosed in parentheses" is marked as `[3.10+]`. This feature was actually added in CPython 3.9 unintentionally, as a side-effect of introducing the new Python PEG parser. It became an official language feature in 3.10.
