@@ -23,7 +23,7 @@ Use a `TypeGuard` annotated function in place of:
     if isinstance(obj, SpecialType):
         obj = cast(SpecialType, obj)
 
-`TypeGuard` is especially appropriate when determining if a variable is of a complex type, beyond what is
+`TypeGuard` is especially appropriate when determining if a variable is of a type beyond what is
 easily checked using `isinstance`.
 
     def is_list_str(x_list) -> bool:
