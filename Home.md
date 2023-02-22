@@ -23,7 +23,7 @@ Publishers are much smarter than authors about sending prospective buyers to the
 [![Python in a Nutshell, 4th edition](https://learning.oreilly.com/library/cover/9781098113544/250w/)](https://www.oreilly.com/library/view/python-in-a/9781098113544/)
 
 O'Reilly also maintain [an Errata page](https://www.oreilly.com/catalog/errata.csp?isbn=0636920602804),
-with which we interact whenever O'Reilly let us know about your input.
+with which we interact whenever they let us know about your input.
 That's important if we go through more than one printing,
 since each release is an opportunity to revise and correct.
 On this site we focus more on expanding the book's content - either with bits we wish we'd included,
