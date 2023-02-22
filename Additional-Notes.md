@@ -7,6 +7,31 @@ This part of the wiki will include material on topics that came to light after t
 
 `[3.11+]` PYTHONSAFEPATH environment variable (or -P command-line switch) to suppress implicit adding of script directory (when invoking a script using `python <script_file_name.py>`) or current directory (when invoking a script by module reference using `python -m <module.submodule>`) to the PYTHONPATH
 
+## Chapter 3 - The Python Language
+
+### Iterable unpacking with `*`
+
+Although we briefly mention dictionary unpacking, where `**d` inside a dict
+display inserts the items of `d` into the display, on p.50, we omitted to
+mention under Sequences that `*i` plays a similar role for iterables
+in list, tuple and set displays.
+
+Both these unpacking features are natural extensions of the forms described
+in steps 1 and 2 of "Matching arguments to parameters" on p.104 with respect to
+function calls. The example below demonstrates the syntax:
+
+```
+>>> lst1 = [1, 2, 3]
+>>> lst2 = ('a', 'b', 'c')
+>>> ["START", *lst1, "MIDDLE", *lst2, "END"]
+['START', 1, 2, 3, 'MIDDLE', 'a', 'b', 'c', 'END']
+```
+
+We suggest you use these forms only when required, and eschew the temptation to
+write `[*x]` rather than `list(x)`, for example.
+While the former may save three characters it is not, or at least not yet,
+sufficiently well recognised by the majority of readers to be considered
+idiomatic.
 
 ## Chapter 5 - Type Annotations
 
