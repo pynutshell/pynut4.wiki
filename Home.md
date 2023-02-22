@@ -4,9 +4,10 @@ If you did, wow, cosmic!
 
 Yes, it _is_ rather big for a nutshell, but what can we tell you?
 Alex Martelli started documenting Python almost twenty years ago.
-The sizes of the authorial team, the language and the book's size have all grown steadily,
-We are happy to report that the long-anticipated demise of Python 2
-has allowed us to avoid any increase in page count
+The sizes of the authorial team, the language and the book have all grown
+roughly in proportion,
+though we are happy to report that the long-anticipated demise of Python 2
+has allowed us to avoid any increase in page count in the 4th edition
 while adding substantial amounts of material to cover versions through 3.11.
 
 You can email us, the authors, as **pynut4 at gmail dot com**.
