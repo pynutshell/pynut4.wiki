@@ -55,7 +55,7 @@ For more information on `TypeGuard` visit the [online docs](https://docs.python.
 `[3.10+, CPython 3.9+]` "Multiple context managers for a with statement can be enclosed in parentheses" is marked as `[3.10+]`. This feature was actually added in CPython 3.9 as a side-effect of introducing the new Python PEG parser. It became an official language feature in 3.10.
 
 
-## Appendix - New Features and Changes in Python 3.7 through 3.11
+## Appendix - New Features and Changes in Python 3.7-3.11
 
 ### Online searchable app
 
