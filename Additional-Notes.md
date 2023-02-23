@@ -31,7 +31,8 @@ We suggest you use these forms only when required, and eschew the temptation to
 write `[*x]` rather than `list(x)`, for example.
 While the former may save three characters it is not, or at least not yet,
 sufficiently well recognised by the majority of readers to be considered
-idiomatic.
+idiomatic. Nevertheless, we have to admit that `[*dct]` seems like an
+attractive alternative to `list(dct.keys())`.
 
 ## Chapter 5 - Type Annotations
 
