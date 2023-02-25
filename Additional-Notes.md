@@ -11,8 +11,8 @@ This part of the wiki will include material on topics that came to light after t
 
 ### Iterable unpacking with `*`
 
-Although we briefly mention dictionary unpacking, where `**d` inside a dict
-display inserts the items of `d` into the display, on p.50, we omitted to
+Although on p.50 we briefly mention dictionary unpacking, where `**d` inside a dict
+display inserts the items of `d` into the display, we omitted to
 mention under Sequences that `*i` plays a similar role for iterables
 in list, tuple and set displays.
 
@@ -31,8 +31,9 @@ We suggest you use these forms only when required, and eschew the temptation to
 write `[*x]` rather than `list(x)`, for example.
 While the former may save three characters it is not, or at least not yet,
 sufficiently well recognised by the majority of readers to be considered
-idiomatic. Nevertheless, we have to admit that `[*dct]` seems like an
-attractive alternative to `list(dct.keys())`.
+idiomatic. While superficially `[*dct]` seems like an attractive alternative
+to `list(dct.keys())`, a little thought suggests the preferred form should
+be `list(dct)`, since iteration over a dictionary yields its keys.
 
 ## Chapter 5 - Type Annotations
 
@@ -71,8 +72,6 @@ should be treated as `list[str]`. This kind of type check would be very difficul
 function calls were used.
 
 For more information on `TypeGuard` visit the [online docs](https://docs.python.org/3/library/typing.html#typing.TypeGuard).
-
-
 
 ## Chapter 6 - Exceptions
 
