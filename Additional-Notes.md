@@ -79,6 +79,12 @@ For more information on `TypeGuard` visit the [online docs](https://docs.python.
 
 `[3.10+, CPython 3.9+]` "Multiple context managers for a with statement can be enclosed in parentheses" is marked as `[3.10+]`. This feature was actually added in CPython 3.9 as a side-effect of introducing the new Python PEG parser. It became an official language feature in 3.10.
 
+## Chapter 8 - Core Builtins and Standard Library Modules
+
+### `cached_property` decorator (p. 269)
+
+Table 8-7 includes the `cached_property` decorator in the `functools` module, with a footnote that this property uses a class-level lock to synchronize access to the property initializer function, with potential for performance issues in a multithreaded application. This lock is removed in Python 3.12 - if its class-level locking behavior is required, it must be implemented in the decorated function.
+
 
 ## Appendix - New Features and Changes in Python 3.7-3.11
 
